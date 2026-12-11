@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lawal Faruk Ayomidimeji – Data Analyst Portfolio</title>
+<meta name="claude:search" content="Online portfolio of a data analyst in Lagos, Nigeria. Shows three retail data projects using Excel, SQL and Python, with bar charts on profit by category and discount levels. Clean teal and red look, single scrolling page with contact details. Also known as a data analyst resume or freelance portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f6f8f8; --surface:#ffffff; --ink:#1c2a30; --muted:#51616a; --line:#d9e1e3;
+  --pos:#2f6f6d; --neg:#c0392b; --head:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;
+  --body:'Source Sans 3','Segoe UI',Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10181b; --surface:#172226; --ink:#e8eff0; --muted:#9fb1b6; --line:#2a3a3f;
+    --pos:#4fb0ab; --neg:#e8685a; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10181b; --surface:#172226; --ink:#e8eff0; --muted:#9fb1b6; --line:#2a3a3f;
+  --pos:#4fb0ab; --neg:#e8685a; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 var(--body)}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);letter-spacing:-.02em}
+.tag{color:var(--pos);font-size:1.2rem;margin:12px 0 18px;max-width:34em}
+.contact{display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--muted);font-size:1rem;margin:0;padding:0;list-style:none}
+.contact a{color:var(--muted)}
+.contact a:hover,.contact a:focus-visible{color:var(--pos)}
+a:focus-visible{outline:2px solid var(--pos);outline-offset:3px}
+header{padding-bottom:28px;border-bottom:3px solid var(--pos)}
+h2{font-size:1.5rem;margin:44px 0 14px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.skills li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:4px 12px;font-weight:600;font-size:1rem}
+article{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px;margin-bottom:20px}
+article h3{font-size:1.3rem}
+.tools{color:var(--pos);font-style:italic;margin:4px 0 12px;font-size:1rem}
+.result{font-weight:600;border-left:4px solid var(--pos);padding-left:14px;margin:16px 0 0}
+.loss{border-left-color:var(--neg)}
+figure{margin:20px 0 0}
+figcaption{color:var(--muted);font-size:.95rem;margin-bottom:6px;font-weight:600}
+svg{display:block;width:100%;height:auto;max-width:100%}
+svg text{fill:var(--ink);font:600 12px var(--body)}
+svg .ax{fill:var(--muted);font-weight:400;font-size:12px}
+.bp{fill:var(--pos)}.bn{fill:var(--neg)}
+svg .zero{stroke:var(--muted);stroke-width:1}
+footer{color:var(--muted);font-size:.95rem;margin-top:40px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Lawal Faruk Ayomidimeji</h1>
+  <p class="tag">Data Analyst turning spreadsheets and raw data into clear, decision-ready dashboards and reports.</p>
+  <ul class="contact">
+    <li><a href="mailto:lawalfaruk96@gmail.com">lawalfaruk96@gmail.com</a></li>
+    <li><a href="tel:+2347057216848">07057216848</a></li>
+    <li>Lagos, Nigeria</li>
+    <li><a href="https://linkedin.com/in/lawal-faruk-14a64343a" rel="noopener">LinkedIn</a></li>
+  </ul>
+</header>
+
+<h2>Skills</h2>
+<ul class="skills">
+  <li>SQL</li><li>Excel (formulas, pivot tables)</li><li>Python</li><li>Power BI</li><li>Tableau</li>
+</ul>
+
+<h2>Projects</h2>
+
+<article>
+  <h3>Retail Profit Analysis: about 10,000 orders</h3>
+  <p class="tools">Tools: Excel (SUMIF, COUNTIF, AVERAGEIF)</p>
+  <p>Analyzed a retail order dataset in Excel to find which product categories were genuinely driving profit, and which only looked strong by sales volume.</p>
+  <p class="result">Technology and Office Supplies generated 94% of total profit combined, while Furniture contributed just 6% despite strong sales volume.</p>
+  <figure>
+    <figcaption>Profit by category (total profit, $)</figcaption>
+    <svg viewBox="0 0 480 240" role="img" aria-label="Bar chart of profit by category: Technology $145,455, Office Supplies $122,418, Furniture $18,451">
+      <line class="zero" x1="30" y1="200" x2="470" y2="200"/>
+      <rect class="bp" x="60" y="50" width="100" height="150"/>
+      <rect class="bp" x="190" y="74" width="100" height="126"/>
+      <rect class="bn" x="320" y="181" width="100" height="19"/>
+      <text x="110" y="42" text-anchor="middle">$145,455</text>
+      <text x="240" y="66" text-anchor="middle">$122,418</text>
+      <text x="370" y="173" text-anchor="middle">$18,451</text>
+      <text class="ax" x="110" y="222" text-anchor="middle">Technology</text>
+      <text class="ax" x="240" y="222" text-anchor="middle">Office Supplies</text>
+      <text class="ax" x="370" y="222" text-anchor="middle">Furniture</text>
+    </svg>
+  </figure>
+</article>
+
+<article>
+  <h3>Regional Discount and Profit-Loss Investigation</h3>
+  <p class="tools">Tools: SQL (SQLite)</p>
+  <p>Extended the profit analysis with SQL queries that group profit by region and category together, to pinpoint exactly where the business was losing money.</p>
+  <p class="result loss">Furniture posted an outright loss of $2,871 in the Central region, driven by an average discount rate of about 30%, nearly double every other region (12–15%).</p>
+</article>
+
+<article>
+  <h3>Discount Threshold Analysis</h3>
+  <p class="tools">Tools: Python (pandas)</p>
+  <p>Used Python to bucket all orders by discount level and calculate average profit per bucket, finding the point where discounting stops being worth it.</p>
+  <p class="result loss">Average profit stays positive up to a 20% discount, then turns negative beyond that, falling to -$107 per order at 31%+ discount.</p>
+  <figure>
+    <figcaption>Average profit per order by discount level ($)</figcaption>
+    <svg viewBox="0 0 480 268" role="img" aria-label="Bar chart of average profit per order by discount: 0% $67, 1-10% $96, 11-20% $25, 21-30% -$46, 31%+ -$107">
+      <line class="zero" x1="20" y1="120" x2="470" y2="120"/>
+      <rect class="bp" x="30" y="60" width="70" height="60"/>
+      <rect class="bp" x="120" y="34" width="70" height="86"/>
+      <rect class="bp" x="210" y="97" width="70" height="23"/>
+      <rect class="bn" x="300" y="120" width="70" height="41"/>
+      <rect class="bn" x="390" y="120" width="70" height="96"/>
+      <text x="65" y="52" text-anchor="middle">$67</text>
+      <text x="155" y="26" text-anchor="middle">$96</text>
+      <text x="245" y="89" text-anchor="middle">$25</text>
+      <text x="335" y="177" text-anchor="middle">-$46</text>
+      <text x="425" y="232" text-anchor="middle">-$107</text>
+      <text class="ax" x="65" y="100" text-anchor="middle" fill="#fff" style="fill:#fff">0%</text>
+      <text class="ax" x="155" y="100" text-anchor="middle" style="fill:#fff">1–10%</text>
+      <text class="ax" x="245" y="114" text-anchor="middle" style="fill:#fff">11–20%</text>
+      <text class="ax" x="335" y="141" text-anchor="middle" style="fill:#fff">21–30%</text>
+      <text class="ax" x="425" y="141" text-anchor="middle" style="fill:#fff">31%+</text>
+    </svg>
+  </figure>
+</article>
+
+<h2>About</h2>
+<p>I help businesses make sense of their data: cleaning messy spreadsheets, writing SQL to pull the numbers that matter, and building dashboards in Power BI or Tableau that are easy to read and act on. I'm reliable, detail-oriented, and comfortable working independently on freelance projects.</p>
+
+<footer>Available for freelance projects. <a href="mailto:lawalfaruk96@gmail.com" style="color:var(--pos)">Get in touch</a>.</footer>
+</main>
+</body>
+</html>
